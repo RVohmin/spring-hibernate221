@@ -1,6 +1,6 @@
 # spring-hibernate221
 
-Учебный проект: интеграция Hibernate со Spring на Java Config.
+Интеграция Hibernate со Spring на Java Config: сущности, DAO и консольное демо.
 
 ## Стек
 
